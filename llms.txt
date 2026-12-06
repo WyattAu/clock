@@ -1,0 +1,14 @@
+# clock
+
+> Trait-based time abstraction with mock clock for testing. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [chronoshift](https://docs.rs/chronoshift): v1.0.1, Trait-based time abstraction with mock clock for testing
+
+## Docs
+
+- [clock site](https://clock.wyattau.com/)
+- [Source](https://github.com/WyattAu/clock)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
